@@ -26,6 +26,23 @@ $ ionic serve
 
 Complete the html pages created with proper required simple code. Also add styling in .scss files for each page
 
-### Output screens
+## UI screens
+
+### Welcome
+
+![](https://github.com/gani938/ICP6/blob/master/documentation/welcome.PNG)
+
+### Register
+
+![](https://github.com/gani938/ICP6/blob/master/documentation/register.PNG)
+
+### Login
+
+![](https://github.com/gani938/ICP6/blob/master/documentation/login.PNG)
+
+### Home
+
+![](https://github.com/gani938/ICP6/blob/master/documentation/home.PNG)
+
 
 
